@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RATZ — gaming, e-sport et communauté.">
+  <meta name="theme-color" content="#0b0812">
+  <title>RATZ — Gaming • Esport • Community</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="RATZ, accueil">RATZ<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      <nav id="mainNav" class="main-nav" aria-label="Navigation principale">
+        <a href="#games">Jeux</a><a href="#news">Actualités</a><a href="#clips">Clips</a>
+        <a href="#esport">E-sport</a><a href="#community">Communauté</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> GAMING · ESPORT · COMMUNITY</p>
+        <h1>PLAY HARD.<br><span>STAY RATZ.</span></h1>
+        <p class="hero-copy" id="heroDescription"></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#games">Explorer les jeux <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" id="heroDiscord" href="#community">Rejoindre la communauté</a>
+        </div>
+        <div class="hero-note"><span>01</span> Un site gaming indépendant, ouvert à tous.</div>
+      </div>
+      <div class="hero-orb" aria-hidden="true"></div>
+    </section>
+
+    <section class="section" id="games">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">NOS UNIVERS</p><h2>Choisis ton terrain.</h2></div>
+          <p>Les jeux et univers suivis par RATZ.</p></div>
+        <div class="game-grid" id="gameGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="news">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">LE FEED GAMING</p><h2>Actualités.</h2></div>
+          <p>Les annonces et nouveautés à la une.</p></div>
+        <div class="card-grid" id="newsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="clips">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">VIDÉOS</p><h2>Clips & moments forts.</h2></div>
+          <p>Ajoute ici tes vidéos et les meilleurs moments de la communauté.</p></div>
+        <div class="card-grid" id="clipsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="esport">
+      <div class="container feature-panel">
+        <div><p class="eyebrow">RATZ ESPORT</p><h2>La compétition commence ici.</h2>
+          <p>Tournois, défis, classements et esprit d'équipe : cette section évoluera avec les projets de RATZ.</p>
+          <a class="button button-ghost" href="#community">Découvrir la communauté</a></div>
+        <div class="feature-mark" aria-hidden="true">R<span>/</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="community">
+      <div class="container community-panel">
+        <div><p class="eyebrow">REJOINS LE MOUVEMENT</p><h2>La communauté RATZ.</h2>
+          <p id="communityText">Les liens de la communauté seront ajoutés ici.</p></div>
+        <a class="button button-primary" id="discordButton" href="mailto:contact@ratz.example">Rejoindre / contacter ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="#home">RATZ<span>.</span></a>
+    <p>© <span id="year"></span> RATZ. Gaming · Esport · Community</p>
+    <a href="#home">Retour en haut ↑</a></div></footer>
+</body>
+</html>
